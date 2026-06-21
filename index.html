@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Datenschutzerklärung — Selector Assistant (Pilot)</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #555;
+    --rule: #d8d8d8;
+    --accent: #1f4e79;
+    --mark-bg: #fff3a3;
+    --mark-border: #c9a700;
+    --banner-bg: #b00020;
+    --note-bg: #fff8e1;
+    --note-border: #e0b400;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--ink);
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 0 1.25rem 4rem;
+    background: #fff;
+  }
+  .draft-banner {
+    background: var(--banner-bg);
+    color: #fff;
+    padding: 1rem 1.25rem;
+    margin: 0 -1.25rem 1.5rem;
+    font-weight: 700;
+    text-align: center;
+    border-bottom: 4px solid #7a0016;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  .draft-banner small {
+    display: block;
+    font-weight: 400;
+    font-size: 0.85rem;
+    margin-top: 0.35rem;
+    opacity: 0.95;
+  }
+  .draft-banner code {
+    background: rgba(255,255,255,0.18);
+    padding: 0.05rem 0.3rem;
+    border-radius: 3px;
+  }
+  h1 { font-size: 1.7rem; color: var(--accent); margin-top: 1.5rem; }
+  h2 { font-size: 1.25rem; color: var(--accent); margin-top: 2.2rem; border-bottom: 1px solid var(--rule); padding-bottom: 0.3rem; }
+  h3 { font-size: 1.05rem; margin-top: 1.6rem; }
+  hr { border: none; border-top: 1px solid var(--rule); margin: 2rem 0; }
+  .stand { color: var(--muted); font-size: 0.95rem; }
+  .stand .draft-note { color: var(--banner-bg); font-weight: 600; }
+  blockquote {
+    margin: 1rem 0;
+    padding: 0.75rem 1rem;
+    border-left: 4px solid var(--accent);
+    background: #f4f7fb;
+  }
+  blockquote.address { font-style: normal; }
+  blockquote.hint { border-left-color: var(--note-border); background: var(--note-bg); }
+  code { font-family: "SF Mono", Menlo, Consolas, monospace; background: #f0f0f0; padding: 0.05rem 0.3rem; border-radius: 3px; font-size: 0.9em; }
+  ul { padding-left: 1.4rem; }
+  li { margin: 0.35rem 0; }
+  mark.ph {
+    background: var(--mark-bg);
+    border: 1px dashed var(--mark-border);
+    padding: 0.1rem 0.4rem;
+    border-radius: 3px;
+    font-weight: 600;
+  }
+  mark.ph::before {
+    content: "⚠ OFFEN — ";
+    font-weight: 700;
+    color: #8a6d00;
+    font-size: 0.85em;
+  }
+  .dpo-note {
+    background: var(--note-bg);
+    border: 1px solid var(--note-border);
+    border-left: 5px solid var(--note-border);
+    padding: 0.85rem 1rem;
+    margin: 1rem 0;
+    border-radius: 4px;
+    font-size: 0.95rem;
+  }
+  .dpo-note strong { color: #8a6d00; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
+</style>
+</head>
+<body>
+
+<div class="draft-banner">
+  Vorläufige Fassung für die nicht-öffentliche Pilot-Erprobung
+  <small>Die abschließende datenschutzrechtliche Prüfung steht noch aus · keine Rechtsberatung</small>
+</div>
+
+<h1>Datenschutzerklärung — Selector Assistant (Pilot)</h1>
+
+<p class="stand"><strong>Stand:</strong> 21.06.2026</p>
+
+<p>Diese Datenschutzerklärung gilt für die Chrome-Browser-Erweiterung <strong>„Selector Assistant“</strong>
+und das zugehörige Backend. Die Erweiterung wird im Rahmen einer <strong>Bachelorarbeit am
+Fachgebiet Software Engineering (FG SE) der Leibniz Universität Hannover (LUH)</strong> als
+<strong>Pilot/Evaluation</strong> mit einem kleinen Kreis bekannter Kolleginnen und Kollegen (ca. 10
+Personen) erprobt. Die Erweiterung wird <strong>nicht öffentlich gelistet</strong> (unlisted), sondern
+ausschließlich per Link an die Teilnehmenden verteilt und auf realen Webseiten eingesetzt.</p>
+
+<p>Sie beschreibt, <strong>welche personenbezogenen Daten</strong> bei der Nutzung verarbeitet werden, <strong>zu
+welchem Zweck</strong>, <strong>auf welcher Rechtsgrundlage</strong>, <strong>an wen</strong> sie weitergegeben werden und
+<strong>welche Rechte</strong> Ihnen als betroffener Person zustehen.</p>
+
+<blockquote>
+  <strong>Kernaussage zur Datenverarbeitung:</strong> Für die <strong>Teilnehmenden der Pilotstudie</strong> findet die
+  gesamte Verarbeitung <strong>innerhalb der Europäischen Union</strong> statt (EU-Hosting + Sprachmodell
+  über AWS Bedrock in der EU-Region). Es gibt <strong>keinen Drittlandtransfer</strong> Ihrer Daten (siehe
+  Abschnitt 6).
+</blockquote>
+
+<hr>
+
+<h2>1. Verantwortlicher</h2>
+
+<p>Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+
+<blockquote class="address">
+  Ben Fischer<br>
+  Steinwedeler Kirchweg 2<br>
+  31275 Lehrte<br>
+  Deutschland<br><br>
+  E-Mail: microsoftben@gmail.com
+</blockquote>
+
+<p>Die Arbeit entsteht am Fachgebiet Software Engineering (FG SE) der Leibniz Universität
+Hannover (LUH).</p>
+
+<p><strong>Datenschutzbeauftragte/r:</strong> Ein Datenschutzbeauftragter ist nicht benannt.</p>
+
+<hr>
+
+<h2>2. Welche Daten verarbeitet werden</h2>
+
+<p>Die Erweiterung wird <strong>nur dann aktiv</strong>, wenn Sie sie bewusst auslösen und auf einer Webseite
+ein Element auswählen („picken“). Es findet <strong>keine Hintergrund-Erfassung</strong> Ihres
+Surfverhaltens statt.</p>
+
+<h3>2.1 Daten, die zur Verarbeitung an das Backend übertragen werden</h3>
+
+<p>Wenn Sie ein Element auswählen, liest die Erweiterung über ein Content-Script (mit
+Berechtigung <code>activeTab</code>/<code>scripting</code>, Host-Match <code>&lt;all_urls&gt;</code>) den <strong>DOM-Kontext rund um das
+gewählte Element</strong> der gerade geöffneten Webseite aus. An das Backend übertragen werden:</p>
+
+<ul>
+  <li><strong>DOM-Kontext</strong> des ausgewählten Elements (ein HTML-ähnlicher Ausschnitt der Seitenstruktur
+    rund um das gewählte Element). Dieser Ausschnitt kann je nach Seite <strong>Textinhalte,
+    Attribut-Werte und Beschriftungen</strong> enthalten, die der DOM an dieser Stelle bereithält.</li>
+  <li><strong><code>team_id</code></strong> — eine pseudonyme Kennung für den Lern-Scope eines Teams.</li>
+  <li><strong><code>user_id</code></strong> — eine <strong>lokal beim ersten Start erzeugte, pseudonyme Installations-Kennung</strong>
+    (zufällige UUID). Sie dient ausschließlich der Zuordnung Ihrer Daten für den Fall einer
+    Löschanfrage und ist <strong>kein Login</strong> und <strong>keine Klarnamen-Identität</strong>.</li>
+</ul>
+
+<h3>2.2 Daten, die das Backend dauerhaft speichert (persistiert)</h3>
+
+<p>Das Backend speichert dauerhaft <strong>nur</strong> die folgenden, datenminimierten Felder:</p>
+
+<ul>
+  <li>die <strong>generierten Selektor-Kandidaten</strong> (CSS/XPath),</li>
+  <li>den <strong>Rang des von Ihnen gewählten Kandidaten</strong>,</li>
+  <li>das <strong>erkannte Test-Framework</strong>,</li>
+  <li>die <strong>Domain</strong> der besuchten Seite (z. B. <code>example.com</code>) — <strong>nicht</strong> die vollständige URL,
+    <strong>nicht</strong> Query-Parameter,</li>
+  <li>die pseudonymen Kennungen <strong><code>team_id</code></strong> und <strong><code>user_id</code></strong>,</li>
+  <li>minimale <strong>Auswertungs-Metadaten</strong> (z. B. Zeitstempel, Prompt-Version,
+    Modell-Bezeichnung).</li>
+</ul>
+
+<p><strong>Ausdrücklich nicht dauerhaft gespeichert</strong> werden <strong>rohes HTML</strong> und der <strong>vollständige
+DOM</strong> der besuchten Seiten (siehe Abschnitt 9, Datenminimierung). Der DOM-Kontext wird nur für
+die Dauer der jeweiligen Anfrage verarbeitet.</p>
+
+<hr>
+
+<h2>3. Zweck der Verarbeitung</h2>
+
+<p>Die Verarbeitung dient ausschließlich dazu,</p>
+
+<ul>
+  <li>aus dem übermittelten DOM-Kontext mithilfe eines <strong>großen Sprachmodells (LLM)</strong> robuste
+    <strong>CSS-/XPath-Selektoren</strong> für die Testautomatisierung zu <strong>generieren</strong> und Ihnen als
+    Vorschläge anzuzeigen, sowie</li>
+  <li>im Rahmen der <strong>wissenschaftlichen Evaluation</strong> der Bachelorarbeit (Pilotstudie) die
+    Qualität und Brauchbarkeit dieser Vorschläge auszuwerten (z. B. welcher Kandidat gewählt
+    wurde, auf welcher Domain, mit welchem Framework).</li>
+</ul>
+
+<p>Eine Verwendung der Daten zu <strong>Werbe-</strong>, <strong>Profiling-</strong> oder anderen, hier nicht genannten
+Zwecken findet <strong>nicht</strong> statt.</p>
+
+<hr>
+
+<h2>4. Rechtsgrundlage</h2>
+
+<p>Rechtsgrundlage der Verarbeitung ist Ihre <strong>Einwilligung</strong> gemäß <strong>Art. 6 Abs. 1 lit. a
+DSGVO</strong>. Sie nehmen freiwillig an der Pilotstudie teil und haben vor der Nutzung eine
+gesonderte Einwilligungserklärung erhalten.</p>
+
+<p>Da für die Teilnehmenden <strong>kein Transfer in ein Drittland</strong> stattfindet (die gesamte
+Verarbeitung erfolgt innerhalb der EU, siehe Abschnitt 6), ist <strong>keine zusätzliche
+Transfer-Rechtsgrundlage</strong> nach Art. 49 DSGVO erforderlich.</p>
+
+<p>Sie können Ihre Einwilligung <strong>jederzeit mit Wirkung für die Zukunft widerrufen</strong> (siehe
+Abschnitt 8). Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt davon
+unberührt.</p>
+
+<hr>
+
+<h2>5. Empfänger / Auftragsverarbeiter</h2>
+
+<p>Zur Erbringung der beschriebenen Funktion werden folgende Dienstleister eingesetzt — <strong>alle
+innerhalb der Europäischen Union</strong>:</p>
+
+<h3>5.1 Hosting des Backends (innerhalb der EU)</h3>
+
+<p>Das Backend (FastAPI) und die Datenbank (PostgreSQL) werden in der <strong>Amazon-Web-Services-Cloud
+(AWS)</strong> in der <strong>EU-Region <code>eu-central-1</code> (Frankfurt)</strong> betrieben.</p>
+
+<ul>
+  <li><strong>Anbieter:</strong> Amazon Web Services EMEA SARL (Sitz: Luxemburg).</li>
+  <li><strong>Standort:</strong> Rechenzentrum in der <strong>EU-Region <code>eu-central-1</code></strong>.</li>
+  <li><strong>Rolle:</strong> Auftragsverarbeiter im Sinne von <strong>Art. 28 DSGVO</strong> (Hosting/Infrastruktur). Es
+    besteht bzw. wird ein <strong>Auftragsverarbeitungsvertrag (AVV)</strong> geschlossen.</li>
+</ul>
+
+<div class="dpo-note">
+  <strong>⚠ VOR DPO-REVIEW KLÄREN (OI-099) — nicht veröffentlichungsreif:</strong>
+  Hosting läuft (Projektentscheidung 2026-06-16, ADR-0027 / Variante 1) in einem AWS-Konto, das
+  von einem Unternehmen betrieben wird. Zu klären: ist dieses Unternehmen dadurch (gemeinsam)
+  Verantwortlicher i.S.v. Art. 26 DSGVO oder ein weiterer Auftragsverarbeiter, und soll/muss es in
+  dieser ÖFFENTLICHEN Erklärung benannt werden? Bis zur Klärung NICHT namentlich aufführen. Exakte
+  AWS-Vertragsentität + AVV/DPA gegen das real genutzte AWS-Konto verifizieren.
+</div>
+
+<h3>5.2 Zugriff auf das Sprachmodell über AWS Bedrock (EU-Region)</h3>
+
+<p>Zur <strong>Generierung</strong> der Selektoren leitet das Backend den übermittelten <strong>DOM-Kontext</strong> an ein
+großes Sprachmodell weiter. Für die <strong>Teilnehmenden der Pilotstudie</strong> erfolgt dieser
+Modellzugriff über <strong>AWS Bedrock in der EU-Region (<code>eu-central-1</code>)</strong>. Die Verarbeitung des
+DOM-Kontextes durch das Sprachmodell bleibt damit <strong>innerhalb der EU</strong>.</p>
+
+<ul>
+  <li><strong>Anbieter:</strong> Amazon Web Services EMEA SARL (Sitz: Luxemburg) — Dienst <strong>AWS Bedrock</strong>,
+    Region <strong><code>eu-central-1</code></strong>.</li>
+  <li><strong>Rolle:</strong> Auftragsverarbeiter im Sinne von <strong>Art. 28 DSGVO</strong> (Sprachmodell-Inferenz). Es
+    besteht bzw. wird ein <strong>Auftragsverarbeitungsvertrag (AVV)</strong> geschlossen; die
+    Verarbeitung erfolgt in der angegebenen EU-Region.</li>
+  <li><strong>Folge:</strong> Da Hosting (5.1) und Modellzugriff (5.2) für Teilnehmende <strong>vollständig in der EU</strong>
+    liegen, findet <strong>kein Drittlandtransfer</strong> statt (siehe Abschnitt 6). Diese
+    Daten-Governance-Entscheidung ist im Projekt als ADR-0027 dokumentiert.</li>
+</ul>
+
+<blockquote class="hint">
+  <strong>Hinweis zur internen Vor-Testphase (Vollständigkeit halber):</strong> In einer <strong>vorgelagerten,
+  rein internen Testphase</strong> hat ausschließlich der Entwickler selbst — mit <strong>eigenen Daten und
+  eigener Einwilligung</strong> — testweise ein in den USA ansässiges Sprachmodell-Gateway
+  (OpenRouter) verwendet. <strong>Daten von Teilnehmenden der Pilotstudie werden hiervon nicht
+  berührt und ausschließlich in der EU verarbeitet.</strong>
+</blockquote>
+
+<hr>
+
+<h2>6. Kein Drittlandtransfer für Teilnehmende</h2>
+
+<p>Für die <strong>Teilnehmenden der Pilotstudie</strong> findet <strong>kein Transfer personenbezogener Daten in ein
+Drittland</strong> statt:</p>
+
+<ul>
+  <li>Das <strong>Backend und die Datenbank</strong> werden innerhalb der <strong>EU</strong> betrieben (Abschnitt 5.1).</li>
+  <li>Der <strong>Modellzugriff</strong> läuft über <strong>AWS Bedrock in der EU-Region (<code>eu-central-1</code>)</strong>, sodass
+    auch der DOM-Kontext <strong>innerhalb der EU</strong> verarbeitet wird (Abschnitt 5.2).</li>
+</ul>
+
+<p>Folglich ist <strong>keine Transfer-Garantie und keine Ausnahme nach Art. 49 DSGVO</strong> (z. B. keine
+ausdrückliche Einwilligung in einen US-Transfer, keine Standardvertragsklauseln für ein
+Drittland) erforderlich. Die Verarbeitung stützt sich allein auf Ihre Einwilligung nach
+<strong>Art. 6 Abs. 1 lit. a DSGVO</strong> (Abschnitt 4).</p>
+
+<p><strong>Hinweis zu Seiteninhalten:</strong> Es ist nicht ausgeschlossen, dass der übermittelte DOM-Kontext
+im Einzelfall Textinhalte, Beschriftungen oder Attribut-Werte der besuchten Seite enthält, die
+personenbezogene Daten darstellen können. Auch wenn diese ausschließlich in der EU verarbeitet
+werden, sollten Sie die Erweiterung <strong>nicht</strong> auf Seiten mit besonders sensiblen Inhalten
+(z. B. personenbezogene Daten Dritter, Gesundheits-, Finanz- oder vertrauliche Geschäftsdaten)
+auslösen.</p>
+
+<hr>
+
+<h2>7. Speicherdauer</h2>
+
+<ul>
+  <li>Die in Abschnitt 2.2 genannten <strong>persistierten Daten</strong> werden für die Dauer der Pilotstudie
+    und ihrer wissenschaftlichen Auswertung gespeichert und anschließend <strong>gelöscht oder
+    anonymisiert</strong>.</li>
+  <li>Geplante Aufbewahrungsdauer: <strong>ein (1) Monat ab Erhebung</strong>; danach werden die
+    Daten gelöscht oder anonymisiert.</li>
+  <li><strong>Rohes HTML</strong> und der <strong>vollständige DOM</strong> werden <strong>nicht dauerhaft gespeichert</strong>; sie
+    werden nur für die Dauer der jeweiligen Anfrage verarbeitet (siehe Abschnitt 9).</li>
+  <li>Bei einem Widerruf der Einwilligung oder einer Löschanfrage (Abschnitt 8) werden die
+    zugeordneten Daten unverzüglich gelöscht.</li>
+</ul>
+
+<hr>
+
+<h2>8. Ihre Rechte als betroffene Person</h2>
+
+<p>Ihnen stehen nach der DSGVO insbesondere folgende Rechte zu:</p>
+
+<ul>
+  <li><strong>Auskunft</strong> (Art. 15 DSGVO) — welche Daten zu Ihrer <code>user_id</code> gespeichert sind.</li>
+  <li><strong>Berichtigung</strong> (Art. 16 DSGVO) — Korrektur unrichtiger Daten.</li>
+  <li><strong>Löschung / „Recht auf Vergessenwerden“</strong> (Art. 17 DSGVO). Für die Umsetzung existiert im
+    Backend ein <strong>dedizierter, pro-<code>user_id</code>-Löschpfad</strong>: Auf Anfrage werden <strong>alle</strong> zu Ihrer
+    <code>user_id</code> gehörenden Datensätze <strong>vollständig hart gelöscht</strong> — und zwar über <strong>alle</strong>
+    betroffenen Tabellen hinweg (Feedback-Daten und Studien-Telemetrie). Eine Löschanfrage
+    richten Sie an die in Abschnitt 1 genannte Kontaktadresse.</li>
+  <li><strong>Einschränkung der Verarbeitung</strong> (Art. 18 DSGVO).</li>
+  <li><strong>Datenübertragbarkeit</strong> (Art. 20 DSGVO).</li>
+  <li><strong>Widerspruch</strong> gegen die Verarbeitung (Art. 21 DSGVO).</li>
+  <li><strong>Widerruf der Einwilligung</strong> (Art. 7 Abs. 3 DSGVO) — jederzeit mit Wirkung für die Zukunft;
+    die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung bleibt unberührt.</li>
+  <li><strong>Beschwerde bei einer Aufsichtsbehörde</strong> (Art. 77 DSGVO). Zuständig ist insbesondere die
+    <strong>Landesbeauftragte für den Datenschutz Niedersachsen (LfD Niedersachsen)</strong>.</li>
+</ul>
+
+<p>Zur Ausübung dieser Rechte genügt eine formlose Nachricht an die in Abschnitt 1 genannte
+Kontaktadresse. Geben Sie dabei nach Möglichkeit Ihre <strong><code>user_id</code></strong> an, damit Ihre Daten
+eindeutig zugeordnet werden können.</p>
+
+<hr>
+
+<h2>9. Datensicherheit und Datenminimierung</h2>
+
+<ul>
+  <li><strong>Datenminimierung (Art. 5 Abs. 1 lit. c DSGVO):</strong> Das Backend speichert <strong>kein rohes HTML</strong>
+    und <strong>nicht den vollständigen DOM</strong>. Persistiert werden ausschließlich die in Abschnitt 2.2
+    aufgeführten, auf den Zweck reduzierten Felder. Statt der vollständigen URL wird nur die
+    <strong>Domain</strong> gespeichert.</li>
+  <li><strong>Pseudonymität:</strong> Es wird <strong>kein Login</strong> und <strong>keine Klarnamen-Identität</strong> erhoben. Die
+    Zuordnung erfolgt allein über die pseudonymen Kennungen <code>team_id</code> und <code>user_id</code>.</li>
+  <li><strong>Lokale Speicherung in der Erweiterung:</strong> <code>team_id</code> und <code>user_id</code> werden lokal in
+    <code>chrome.storage.local</code> Ihres Browsers gehalten. Bei einem Zurücksetzen/Entfernen der
+    Erweiterung können diese Kennungen verloren gehen.</li>
+  <li><strong>Standort der Verarbeitung und Speicherung:</strong> Sowohl die dauerhafte Speicherung (PostgreSQL,
+    Abschnitt 5.1) als auch der Modellzugriff (AWS Bedrock, EU-Region, Abschnitt 5.2) liegen
+    <strong>innerhalb der EU</strong>. Ein Drittlandtransfer findet für Teilnehmende nicht statt (Abschnitt 6).</li>
+  <li>Es werden angemessene technische und organisatorische Maßnahmen zum Schutz Ihrer Daten
+    getroffen (u. a. Zugriffsbeschränkung; der Löschpfad ist <strong>kein</strong> offener HTTP-Endpunkt,
+    sondern nur durch den Verantwortlichen aufrufbar).</li>
+</ul>
+
+<hr>
+
+<h2>10. Kontakt</h2>
+
+<p>Bei Fragen zu dieser Datenschutzerklärung, zur Verarbeitung Ihrer Daten oder zur Ausübung Ihrer
+Rechte wenden Sie sich bitte an:</p>
+
+<blockquote class="address">
+  Ben Fischer<br>
+  E-Mail: microsoftben@gmail.com
+</blockquote>
+
+<hr>
+
+<h2>11. Stand und Änderungen</h2>
+
+<p>Diese Datenschutzerklärung hat den Stand <strong>21.06.2026</strong>. Sollte
+sich die Datenverarbeitung ändern (z. B. ein Wechsel des Modellzugriffs weg von AWS Bedrock in
+der EU-Region), wird diese Erklärung entsprechend aktualisiert und den Teilnehmenden
+mitgeteilt — insbesondere, falls dadurch ein Drittlandtransfer entstünde, der eine geänderte
+Rechtsgrundlage erfordert.</p>
+
+<footer>
+  Vorläufige Fassung für die nicht-öffentliche Pilot-Erprobung (Stand 21.06.2026). Die
+  abschließende datenschutzrechtliche Prüfung durch den/die LUH-Datenschutzbeauftragte/n steht
+  noch aus. Diese Erklärung ist keine Rechtsberatung.
+</footer>
+
+</body>
+</html>
